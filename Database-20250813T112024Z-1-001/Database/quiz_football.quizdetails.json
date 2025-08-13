@@ -1,0 +1,3416 @@
+[{
+  "_id": {
+    "$oid": "67fe4affc45b234961925ba3"
+  },
+  "quiz_id": {
+    "$oid": "67fe4affc45b234961925ba0"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67fe4affc45b234961925ba5"
+  },
+  "quiz_id": {
+    "$oid": "67fe4affc45b234961925ba0"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67fe4affc45b234961925ba4"
+  },
+  "quiz_id": {
+    "$oid": "67fe4affc45b234961925ba0"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67fe4affc45b234961925ba2"
+  },
+  "quiz_id": {
+    "$oid": "67fe4affc45b234961925ba0"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67fe4affc45b234961925ba6"
+  },
+  "quiz_id": {
+    "$oid": "67fe4affc45b234961925ba0"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff02a7a57e231945e82e09"
+  },
+  "quiz_id": {
+    "$oid": "67ff02a6a57e231945e82e04"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff02a7a57e231945e82e0a"
+  },
+  "quiz_id": {
+    "$oid": "67ff02a6a57e231945e82e04"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff02a7a57e231945e82e06"
+  },
+  "quiz_id": {
+    "$oid": "67ff02a6a57e231945e82e04"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff02a7a57e231945e82e08"
+  },
+  "quiz_id": {
+    "$oid": "67ff02a6a57e231945e82e04"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 1,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff02a7a57e231945e82e07"
+  },
+  "quiz_id": {
+    "$oid": "67ff02a6a57e231945e82e04"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff03f7a57e231945e82e17"
+  },
+  "quiz_id": {
+    "$oid": "67ff03f6a57e231945e82e12"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff03f7a57e231945e82e14"
+  },
+  "quiz_id": {
+    "$oid": "67ff03f6a57e231945e82e12"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 0,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff03f7a57e231945e82e16"
+  },
+  "quiz_id": {
+    "$oid": "67ff03f6a57e231945e82e12"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 3,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff03f7a57e231945e82e18"
+  },
+  "quiz_id": {
+    "$oid": "67ff03f6a57e231945e82e12"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 1,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff03f7a57e231945e82e15"
+  },
+  "quiz_id": {
+    "$oid": "67ff03f6a57e231945e82e12"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 1,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff0e26109434d71852c127"
+  },
+  "quiz_id": {
+    "$oid": "67ff0e25109434d71852c121"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 2,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff0e26109434d71852c125"
+  },
+  "quiz_id": {
+    "$oid": "67ff0e25109434d71852c121"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 1,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff0e26109434d71852c126"
+  },
+  "quiz_id": {
+    "$oid": "67ff0e25109434d71852c121"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 0,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff0e26109434d71852c123"
+  },
+  "quiz_id": {
+    "$oid": "67ff0e25109434d71852c121"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 0,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff0e26109434d71852c124"
+  },
+  "quiz_id": {
+    "$oid": "67ff0e25109434d71852c121"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 0,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff0e99109434d71852c12d"
+  },
+  "quiz_id": {
+    "$oid": "67ff0e99109434d71852c12b"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff0e99109434d71852c131"
+  },
+  "quiz_id": {
+    "$oid": "67ff0e99109434d71852c12b"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff0e99109434d71852c12e"
+  },
+  "quiz_id": {
+    "$oid": "67ff0e99109434d71852c12b"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff0e99109434d71852c12f"
+  },
+  "quiz_id": {
+    "$oid": "67ff0e99109434d71852c12b"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff0e99109434d71852c130"
+  },
+  "quiz_id": {
+    "$oid": "67ff0e99109434d71852c12b"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff0eea109434d71852c13a"
+  },
+  "quiz_id": {
+    "$oid": "67ff0eea109434d71852c135"
+  },
+  "question_id": {
+    "$oid": "67fe09f36445e7acf8c5c768"
+  },
+  "selected_answer": 0,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff0eea109434d71852c137"
+  },
+  "quiz_id": {
+    "$oid": "67ff0eea109434d71852c135"
+  },
+  "question_id": {
+    "$oid": "67fe09f36445e7acf8c5c769"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff0eea109434d71852c138"
+  },
+  "quiz_id": {
+    "$oid": "67ff0eea109434d71852c135"
+  },
+  "question_id": {
+    "$oid": "67fe09f36445e7acf8c5c767"
+  },
+  "selected_answer": 1,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff0eea109434d71852c139"
+  },
+  "quiz_id": {
+    "$oid": "67ff0eea109434d71852c135"
+  },
+  "question_id": {
+    "$oid": "67fe09f36445e7acf8c5c764"
+  },
+  "selected_answer": 1,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff0eea109434d71852c13b"
+  },
+  "quiz_id": {
+    "$oid": "67ff0eea109434d71852c135"
+  },
+  "question_id": {
+    "$oid": "67fe09f36445e7acf8c5c76a"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680121dc37176c44a9f69d26"
+  },
+  "quiz_id": {
+    "$oid": "680121dc37176c44a9f69d24"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680121dc37176c44a9f69d2a"
+  },
+  "quiz_id": {
+    "$oid": "680121dc37176c44a9f69d24"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680121dc37176c44a9f69d29"
+  },
+  "quiz_id": {
+    "$oid": "680121dc37176c44a9f69d24"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680121dc37176c44a9f69d27"
+  },
+  "quiz_id": {
+    "$oid": "680121dc37176c44a9f69d24"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680121dc37176c44a9f69d28"
+  },
+  "quiz_id": {
+    "$oid": "680121dc37176c44a9f69d24"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68070827013b4953461a42b0"
+  },
+  "quiz_id": {
+    "$oid": "68070827013b4953461a42ae"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68070827013b4953461a42b1"
+  },
+  "quiz_id": {
+    "$oid": "68070827013b4953461a42ae"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68070827013b4953461a42b2"
+  },
+  "quiz_id": {
+    "$oid": "68070827013b4953461a42ae"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68070827013b4953461a42b3"
+  },
+  "quiz_id": {
+    "$oid": "68070827013b4953461a42ae"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68070827013b4953461a42b4"
+  },
+  "quiz_id": {
+    "$oid": "68070827013b4953461a42ae"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680710abbc044de11023fe97"
+  },
+  "quiz_id": {
+    "$oid": "680710abbc044de11023fe95"
+  },
+  "question_id": {
+    "$oid": "67fe0a036445e7acf8c5c76d"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680710abbc044de11023fe98"
+  },
+  "quiz_id": {
+    "$oid": "680710abbc044de11023fe95"
+  },
+  "question_id": {
+    "$oid": "67fe0a036445e7acf8c5c76b"
+  },
+  "selected_answer": 2,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680710abbc044de11023fe99"
+  },
+  "quiz_id": {
+    "$oid": "680710abbc044de11023fe95"
+  },
+  "question_id": {
+    "$oid": "67fe0a036445e7acf8c5c770"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680710abbc044de11023fe9a"
+  },
+  "quiz_id": {
+    "$oid": "680710abbc044de11023fe95"
+  },
+  "question_id": {
+    "$oid": "67fe0a036445e7acf8c5c76e"
+  },
+  "selected_answer": 3,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680710abbc044de11023fe9b"
+  },
+  "quiz_id": {
+    "$oid": "680710abbc044de11023fe95"
+  },
+  "question_id": {
+    "$oid": "67fe0a036445e7acf8c5c76c"
+  },
+  "selected_answer": 0,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680710debc044de11023fea7"
+  },
+  "quiz_id": {
+    "$oid": "680710debc044de11023fea5"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680710debc044de11023fea8"
+  },
+  "quiz_id": {
+    "$oid": "680710debc044de11023fea5"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680710debc044de11023fea9"
+  },
+  "quiz_id": {
+    "$oid": "680710debc044de11023fea5"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680710debc044de11023feaa"
+  },
+  "quiz_id": {
+    "$oid": "680710debc044de11023fea5"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680710debc044de11023feab"
+  },
+  "quiz_id": {
+    "$oid": "680710debc044de11023fea5"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6807690e01108ca0c00bbbdb"
+  },
+  "quiz_id": {
+    "$oid": "6807690d01108ca0c00bbbd9"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6807690e01108ca0c00bbbdc"
+  },
+  "quiz_id": {
+    "$oid": "6807690d01108ca0c00bbbd9"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6807690e01108ca0c00bbbdd"
+  },
+  "quiz_id": {
+    "$oid": "6807690d01108ca0c00bbbd9"
+  },
+  "question_id": {
+    "$oid": "6807680a01108ca0c00bbbcb"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6807690e01108ca0c00bbbde"
+  },
+  "quiz_id": {
+    "$oid": "6807690d01108ca0c00bbbd9"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6807690e01108ca0c00bbbdf"
+  },
+  "quiz_id": {
+    "$oid": "6807690d01108ca0c00bbbd9"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680845f9d81377fa8d0d3dea"
+  },
+  "quiz_id": {
+    "$oid": "680845f9d81377fa8d0d3de8"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680845f9d81377fa8d0d3deb"
+  },
+  "quiz_id": {
+    "$oid": "680845f9d81377fa8d0d3de8"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680845f9d81377fa8d0d3dec"
+  },
+  "quiz_id": {
+    "$oid": "680845f9d81377fa8d0d3de8"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680845f9d81377fa8d0d3ded"
+  },
+  "quiz_id": {
+    "$oid": "680845f9d81377fa8d0d3de8"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680845f9d81377fa8d0d3dee"
+  },
+  "quiz_id": {
+    "$oid": "680845f9d81377fa8d0d3de8"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68084af833c0f91e306ec0ad"
+  },
+  "quiz_id": {
+    "$oid": "68084af833c0f91e306ec0ab"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 1,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68084af833c0f91e306ec0ae"
+  },
+  "quiz_id": {
+    "$oid": "68084af833c0f91e306ec0ab"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68084af833c0f91e306ec0af"
+  },
+  "quiz_id": {
+    "$oid": "68084af833c0f91e306ec0ab"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 1,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68084af833c0f91e306ec0b0"
+  },
+  "quiz_id": {
+    "$oid": "68084af833c0f91e306ec0ab"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 2,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68084af833c0f91e306ec0b1"
+  },
+  "quiz_id": {
+    "$oid": "68084af833c0f91e306ec0ab"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185a45e28daee3ab813702"
+  },
+  "quiz_id": {
+    "$oid": "68185a45e28daee3ab813700"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185a45e28daee3ab813703"
+  },
+  "quiz_id": {
+    "$oid": "68185a45e28daee3ab813700"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185a45e28daee3ab813704"
+  },
+  "quiz_id": {
+    "$oid": "68185a45e28daee3ab813700"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185a45e28daee3ab813705"
+  },
+  "quiz_id": {
+    "$oid": "68185a45e28daee3ab813700"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185a45e28daee3ab813706"
+  },
+  "quiz_id": {
+    "$oid": "68185a45e28daee3ab813700"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185a9ee28daee3ab81370d"
+  },
+  "quiz_id": {
+    "$oid": "68185a9ee28daee3ab81370b"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185a9ee28daee3ab81370e"
+  },
+  "quiz_id": {
+    "$oid": "68185a9ee28daee3ab81370b"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185a9ee28daee3ab81370f"
+  },
+  "quiz_id": {
+    "$oid": "68185a9ee28daee3ab81370b"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185a9ee28daee3ab813710"
+  },
+  "quiz_id": {
+    "$oid": "68185a9ee28daee3ab81370b"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185a9ee28daee3ab813711"
+  },
+  "quiz_id": {
+    "$oid": "68185a9ee28daee3ab81370b"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185b59e28daee3ab813718"
+  },
+  "quiz_id": {
+    "$oid": "68185b59e28daee3ab813716"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185b59e28daee3ab813719"
+  },
+  "quiz_id": {
+    "$oid": "68185b59e28daee3ab813716"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185b59e28daee3ab81371a"
+  },
+  "quiz_id": {
+    "$oid": "68185b59e28daee3ab813716"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185b59e28daee3ab81371b"
+  },
+  "quiz_id": {
+    "$oid": "68185b59e28daee3ab813716"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185b59e28daee3ab81371c"
+  },
+  "quiz_id": {
+    "$oid": "68185b59e28daee3ab813716"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185d29e28daee3ab81372f"
+  },
+  "quiz_id": {
+    "$oid": "68185d29e28daee3ab81372d"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185d29e28daee3ab813730"
+  },
+  "quiz_id": {
+    "$oid": "68185d29e28daee3ab81372d"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185d29e28daee3ab813731"
+  },
+  "quiz_id": {
+    "$oid": "68185d29e28daee3ab81372d"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185d29e28daee3ab813732"
+  },
+  "quiz_id": {
+    "$oid": "68185d29e28daee3ab81372d"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185d29e28daee3ab813733"
+  },
+  "quiz_id": {
+    "$oid": "68185d29e28daee3ab81372d"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185ff73f5d0138b945b0de"
+  },
+  "quiz_id": {
+    "$oid": "68185ff73f5d0138b945b0dc"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185ff73f5d0138b945b0df"
+  },
+  "quiz_id": {
+    "$oid": "68185ff73f5d0138b945b0dc"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185ff73f5d0138b945b0e0"
+  },
+  "quiz_id": {
+    "$oid": "68185ff73f5d0138b945b0dc"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185ff73f5d0138b945b0e1"
+  },
+  "quiz_id": {
+    "$oid": "68185ff73f5d0138b945b0dc"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185ff73f5d0138b945b0e2"
+  },
+  "quiz_id": {
+    "$oid": "68185ff73f5d0138b945b0dc"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681860f18730a0001d074e70"
+  },
+  "quiz_id": {
+    "$oid": "681860f18730a0001d074e6e"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681860f18730a0001d074e71"
+  },
+  "quiz_id": {
+    "$oid": "681860f18730a0001d074e6e"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681860f18730a0001d074e72"
+  },
+  "quiz_id": {
+    "$oid": "681860f18730a0001d074e6e"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681860f18730a0001d074e73"
+  },
+  "quiz_id": {
+    "$oid": "681860f18730a0001d074e6e"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681860f18730a0001d074e74"
+  },
+  "quiz_id": {
+    "$oid": "681860f18730a0001d074e6e"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681861008730a0001d074e7a"
+  },
+  "quiz_id": {
+    "$oid": "681860ff8730a0001d074e78"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 1,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681861008730a0001d074e7b"
+  },
+  "quiz_id": {
+    "$oid": "681860ff8730a0001d074e78"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 1,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681861008730a0001d074e7c"
+  },
+  "quiz_id": {
+    "$oid": "681860ff8730a0001d074e78"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681861008730a0001d074e7d"
+  },
+  "quiz_id": {
+    "$oid": "681860ff8730a0001d074e78"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 1,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681861008730a0001d074e7e"
+  },
+  "quiz_id": {
+    "$oid": "681860ff8730a0001d074e78"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 1,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681861138730a0001d074e84"
+  },
+  "quiz_id": {
+    "$oid": "681861128730a0001d074e82"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681861138730a0001d074e85"
+  },
+  "quiz_id": {
+    "$oid": "681861128730a0001d074e82"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681861138730a0001d074e86"
+  },
+  "quiz_id": {
+    "$oid": "681861128730a0001d074e82"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 0,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681861138730a0001d074e87"
+  },
+  "quiz_id": {
+    "$oid": "681861128730a0001d074e82"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 0,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681861138730a0001d074e88"
+  },
+  "quiz_id": {
+    "$oid": "681861128730a0001d074e82"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681861f78730a0001d074e8e"
+  },
+  "quiz_id": {
+    "$oid": "681861f78730a0001d074e8c"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 0,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681861f78730a0001d074e8f"
+  },
+  "quiz_id": {
+    "$oid": "681861f78730a0001d074e8c"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681861f78730a0001d074e90"
+  },
+  "quiz_id": {
+    "$oid": "681861f78730a0001d074e8c"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681861f78730a0001d074e91"
+  },
+  "quiz_id": {
+    "$oid": "681861f78730a0001d074e8c"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 0,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681861f78730a0001d074e92"
+  },
+  "quiz_id": {
+    "$oid": "681861f78730a0001d074e8c"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 0,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681863af0ee5b056560295a4"
+  },
+  "quiz_id": {
+    "$oid": "681863af0ee5b056560295a2"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 1,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681863af0ee5b056560295a5"
+  },
+  "quiz_id": {
+    "$oid": "681863af0ee5b056560295a2"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 1,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681863af0ee5b056560295a6"
+  },
+  "quiz_id": {
+    "$oid": "681863af0ee5b056560295a2"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681863af0ee5b056560295a7"
+  },
+  "quiz_id": {
+    "$oid": "681863af0ee5b056560295a2"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 1,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681863af0ee5b056560295a8"
+  },
+  "quiz_id": {
+    "$oid": "681863af0ee5b056560295a2"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 1,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6818649c0ee5b056560295b6"
+  },
+  "quiz_id": {
+    "$oid": "6818649c0ee5b056560295b4"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 0,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6818649c0ee5b056560295b7"
+  },
+  "quiz_id": {
+    "$oid": "6818649c0ee5b056560295b4"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 0,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6818649c0ee5b056560295b8"
+  },
+  "quiz_id": {
+    "$oid": "6818649c0ee5b056560295b4"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6818649c0ee5b056560295b9"
+  },
+  "quiz_id": {
+    "$oid": "6818649c0ee5b056560295b4"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 0,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6818649c0ee5b056560295ba"
+  },
+  "quiz_id": {
+    "$oid": "6818649c0ee5b056560295b4"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681867540ee5b056560295c9"
+  },
+  "quiz_id": {
+    "$oid": "681867540ee5b056560295c7"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 0,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681867540ee5b056560295ca"
+  },
+  "quiz_id": {
+    "$oid": "681867540ee5b056560295c7"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681867540ee5b056560295cb"
+  },
+  "quiz_id": {
+    "$oid": "681867540ee5b056560295c7"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681867540ee5b056560295cc"
+  },
+  "quiz_id": {
+    "$oid": "681867540ee5b056560295c7"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 3,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681867540ee5b056560295cd"
+  },
+  "quiz_id": {
+    "$oid": "681867540ee5b056560295c7"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 3,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6818686f0ee5b056560295d8"
+  },
+  "quiz_id": {
+    "$oid": "6818686f0ee5b056560295d6"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6818686f0ee5b056560295d9"
+  },
+  "quiz_id": {
+    "$oid": "6818686f0ee5b056560295d6"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 1,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6818686f0ee5b056560295da"
+  },
+  "quiz_id": {
+    "$oid": "6818686f0ee5b056560295d6"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6818686f0ee5b056560295db"
+  },
+  "quiz_id": {
+    "$oid": "6818686f0ee5b056560295d6"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6818686f0ee5b056560295dc"
+  },
+  "quiz_id": {
+    "$oid": "6818686f0ee5b056560295d6"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 0,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68186b090ee5b056560295f0"
+  },
+  "quiz_id": {
+    "$oid": "68186b090ee5b056560295ee"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68186b090ee5b056560295f1"
+  },
+  "quiz_id": {
+    "$oid": "68186b090ee5b056560295ee"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68186b090ee5b056560295f2"
+  },
+  "quiz_id": {
+    "$oid": "68186b090ee5b056560295ee"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68186b090ee5b056560295f3"
+  },
+  "quiz_id": {
+    "$oid": "68186b090ee5b056560295ee"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68186b090ee5b056560295f4"
+  },
+  "quiz_id": {
+    "$oid": "68186b090ee5b056560295ee"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68186bb60ee5b056560295fe"
+  },
+  "quiz_id": {
+    "$oid": "68186bb60ee5b056560295fc"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68186bb60ee5b056560295ff"
+  },
+  "quiz_id": {
+    "$oid": "68186bb60ee5b056560295fc"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 0,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68186bb60ee5b05656029600"
+  },
+  "quiz_id": {
+    "$oid": "68186bb60ee5b056560295fc"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 0,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68186bb60ee5b05656029601"
+  },
+  "quiz_id": {
+    "$oid": "68186bb60ee5b056560295fc"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68186bb60ee5b05656029602"
+  },
+  "quiz_id": {
+    "$oid": "68186bb60ee5b056560295fc"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6819964d3b6fa61ee9366e61"
+  },
+  "quiz_id": {
+    "$oid": "6819964d3b6fa61ee9366e5f"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6819964d3b6fa61ee9366e62"
+  },
+  "quiz_id": {
+    "$oid": "6819964d3b6fa61ee9366e5f"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6819964d3b6fa61ee9366e63"
+  },
+  "quiz_id": {
+    "$oid": "6819964d3b6fa61ee9366e5f"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6819964d3b6fa61ee9366e64"
+  },
+  "quiz_id": {
+    "$oid": "6819964d3b6fa61ee9366e5f"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6819964d3b6fa61ee9366e65"
+  },
+  "quiz_id": {
+    "$oid": "6819964d3b6fa61ee9366e5f"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681998ee3b6fa61ee9366e70"
+  },
+  "quiz_id": {
+    "$oid": "681998ee3b6fa61ee9366e6e"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681998ee3b6fa61ee9366e71"
+  },
+  "quiz_id": {
+    "$oid": "681998ee3b6fa61ee9366e6e"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681998ee3b6fa61ee9366e72"
+  },
+  "quiz_id": {
+    "$oid": "681998ee3b6fa61ee9366e6e"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681998ee3b6fa61ee9366e73"
+  },
+  "quiz_id": {
+    "$oid": "681998ee3b6fa61ee9366e6e"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681998ee3b6fa61ee9366e74"
+  },
+  "quiz_id": {
+    "$oid": "681998ee3b6fa61ee9366e6e"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681999083b6fa61ee9366e7c"
+  },
+  "quiz_id": {
+    "$oid": "681999083b6fa61ee9366e7a"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681999083b6fa61ee9366e7d"
+  },
+  "quiz_id": {
+    "$oid": "681999083b6fa61ee9366e7a"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681999083b6fa61ee9366e7e"
+  },
+  "quiz_id": {
+    "$oid": "681999083b6fa61ee9366e7a"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681999083b6fa61ee9366e7f"
+  },
+  "quiz_id": {
+    "$oid": "681999083b6fa61ee9366e7a"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681999083b6fa61ee9366e80"
+  },
+  "quiz_id": {
+    "$oid": "681999083b6fa61ee9366e7a"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68199a3e3b6fa61ee9366e8b"
+  },
+  "quiz_id": {
+    "$oid": "68199a3e3b6fa61ee9366e89"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68199a3e3b6fa61ee9366e8c"
+  },
+  "quiz_id": {
+    "$oid": "68199a3e3b6fa61ee9366e89"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68199a3e3b6fa61ee9366e8d"
+  },
+  "quiz_id": {
+    "$oid": "68199a3e3b6fa61ee9366e89"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68199a3e3b6fa61ee9366e8e"
+  },
+  "quiz_id": {
+    "$oid": "68199a3e3b6fa61ee9366e89"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68199a3e3b6fa61ee9366e8f"
+  },
+  "quiz_id": {
+    "$oid": "68199a3e3b6fa61ee9366e89"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68199b2b3b6fa61ee9366ebe"
+  },
+  "quiz_id": {
+    "$oid": "68199b2b3b6fa61ee9366ebc"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68199b2b3b6fa61ee9366ebf"
+  },
+  "quiz_id": {
+    "$oid": "68199b2b3b6fa61ee9366ebc"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68199b2b3b6fa61ee9366ec0"
+  },
+  "quiz_id": {
+    "$oid": "68199b2b3b6fa61ee9366ebc"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68199b2b3b6fa61ee9366ec1"
+  },
+  "quiz_id": {
+    "$oid": "68199b2b3b6fa61ee9366ebc"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68199b2b3b6fa61ee9366ec2"
+  },
+  "quiz_id": {
+    "$oid": "68199b2b3b6fa61ee9366ebc"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 3,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68199b913b6fa61ee9366eca"
+  },
+  "quiz_id": {
+    "$oid": "68199b913b6fa61ee9366ec8"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68199b913b6fa61ee9366ecb"
+  },
+  "quiz_id": {
+    "$oid": "68199b913b6fa61ee9366ec8"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68199b913b6fa61ee9366ecc"
+  },
+  "quiz_id": {
+    "$oid": "68199b913b6fa61ee9366ec8"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 1,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68199b913b6fa61ee9366ecd"
+  },
+  "quiz_id": {
+    "$oid": "68199b913b6fa61ee9366ec8"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 2,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68199b913b6fa61ee9366ece"
+  },
+  "quiz_id": {
+    "$oid": "68199b913b6fa61ee9366ec8"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 2,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6819b5130ae140dd7790ddf2"
+  },
+  "quiz_id": {
+    "$oid": "6819b5130ae140dd7790ddf0"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6819b5130ae140dd7790ddf3"
+  },
+  "quiz_id": {
+    "$oid": "6819b5130ae140dd7790ddf0"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6819b5130ae140dd7790ddf4"
+  },
+  "quiz_id": {
+    "$oid": "6819b5130ae140dd7790ddf0"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6819b5130ae140dd7790ddf5"
+  },
+  "quiz_id": {
+    "$oid": "6819b5130ae140dd7790ddf0"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6819b5130ae140dd7790ddf6"
+  },
+  "quiz_id": {
+    "$oid": "6819b5130ae140dd7790ddf0"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681aafd39b99f228a9a2e778"
+  },
+  "quiz_id": {
+    "$oid": "681aafd39b99f228a9a2e776"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681aafd39b99f228a9a2e779"
+  },
+  "quiz_id": {
+    "$oid": "681aafd39b99f228a9a2e776"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681aafd39b99f228a9a2e77a"
+  },
+  "quiz_id": {
+    "$oid": "681aafd39b99f228a9a2e776"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681aafd39b99f228a9a2e77b"
+  },
+  "quiz_id": {
+    "$oid": "681aafd39b99f228a9a2e776"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681aafd39b99f228a9a2e77c"
+  },
+  "quiz_id": {
+    "$oid": "681aafd39b99f228a9a2e776"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681ab5b9b1d35180ef67ae30"
+  },
+  "quiz_id": {
+    "$oid": "681ab5b9b1d35180ef67ae2e"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681ab5b9b1d35180ef67ae31"
+  },
+  "quiz_id": {
+    "$oid": "681ab5b9b1d35180ef67ae2e"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 1,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681ab5b9b1d35180ef67ae32"
+  },
+  "quiz_id": {
+    "$oid": "681ab5b9b1d35180ef67ae2e"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681ab5b9b1d35180ef67ae33"
+  },
+  "quiz_id": {
+    "$oid": "681ab5b9b1d35180ef67ae2e"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 2,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681ab5b9b1d35180ef67ae34"
+  },
+  "quiz_id": {
+    "$oid": "681ab5b9b1d35180ef67ae2e"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681ab5bfb1d35180ef67ae38"
+  },
+  "quiz_id": {
+    "$oid": "681ab5bfb1d35180ef67ae36"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 3,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681ab5bfb1d35180ef67ae39"
+  },
+  "quiz_id": {
+    "$oid": "681ab5bfb1d35180ef67ae36"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 3,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681ab5bfb1d35180ef67ae3a"
+  },
+  "quiz_id": {
+    "$oid": "681ab5bfb1d35180ef67ae36"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681ab5bfb1d35180ef67ae3b"
+  },
+  "quiz_id": {
+    "$oid": "681ab5bfb1d35180ef67ae36"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681ab5bfb1d35180ef67ae3c"
+  },
+  "quiz_id": {
+    "$oid": "681ab5bfb1d35180ef67ae36"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681ab5d7b1d35180ef67ae44"
+  },
+  "quiz_id": {
+    "$oid": "681ab5d7b1d35180ef67ae42"
+  },
+  "question_id": {
+    "$oid": "67fe09f36445e7acf8c5c768"
+  },
+  "selected_answer": 2,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681ab5d7b1d35180ef67ae45"
+  },
+  "quiz_id": {
+    "$oid": "681ab5d7b1d35180ef67ae42"
+  },
+  "question_id": {
+    "$oid": "67fe09f36445e7acf8c5c769"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681ab5d7b1d35180ef67ae46"
+  },
+  "quiz_id": {
+    "$oid": "681ab5d7b1d35180ef67ae42"
+  },
+  "question_id": {
+    "$oid": "67fe09f36445e7acf8c5c765"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681ab5d7b1d35180ef67ae47"
+  },
+  "quiz_id": {
+    "$oid": "681ab5d7b1d35180ef67ae42"
+  },
+  "question_id": {
+    "$oid": "67fe09f36445e7acf8c5c76a"
+  },
+  "selected_answer": 2,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681ab5d7b1d35180ef67ae48"
+  },
+  "quiz_id": {
+    "$oid": "681ab5d7b1d35180ef67ae42"
+  },
+  "question_id": {
+    "$oid": "67fe09f36445e7acf8c5c767"
+  },
+  "selected_answer": 1,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681c67962735433ebc6908aa"
+  },
+  "quiz_id": {
+    "$oid": "681c67962735433ebc6908a8"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681c67962735433ebc6908ae"
+  },
+  "quiz_id": {
+    "$oid": "681c67962735433ebc6908a8"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681c67962735433ebc6908ab"
+  },
+  "quiz_id": {
+    "$oid": "681c67962735433ebc6908a8"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681c67962735433ebc6908ac"
+  },
+  "quiz_id": {
+    "$oid": "681c67962735433ebc6908a8"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681c67962735433ebc6908ad"
+  },
+  "quiz_id": {
+    "$oid": "681c67962735433ebc6908a8"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681c67d02735433ebc6908b7"
+  },
+  "quiz_id": {
+    "$oid": "681c67cf2735433ebc6908b4"
+  },
+  "question_id": {
+    "$oid": "67fe09f36445e7acf8c5c764"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681c67d02735433ebc6908ba"
+  },
+  "quiz_id": {
+    "$oid": "681c67cf2735433ebc6908b4"
+  },
+  "question_id": {
+    "$oid": "67fe09f36445e7acf8c5c765"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681c67d02735433ebc6908b6"
+  },
+  "quiz_id": {
+    "$oid": "681c67cf2735433ebc6908b4"
+  },
+  "question_id": {
+    "$oid": "67fe09f36445e7acf8c5c76a"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681c67d02735433ebc6908b9"
+  },
+  "quiz_id": {
+    "$oid": "681c67cf2735433ebc6908b4"
+  },
+  "question_id": {
+    "$oid": "67fe09f36445e7acf8c5c768"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681c67d02735433ebc6908b8"
+  },
+  "quiz_id": {
+    "$oid": "681c67cf2735433ebc6908b4"
+  },
+  "question_id": {
+    "$oid": "67fe09f36445e7acf8c5c769"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6823362b7151a37fcb4d4e5b"
+  },
+  "quiz_id": {
+    "$oid": "6823362b7151a37fcb4d4e59"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6823362b7151a37fcb4d4e5c"
+  },
+  "quiz_id": {
+    "$oid": "6823362b7151a37fcb4d4e59"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6823362b7151a37fcb4d4e5d"
+  },
+  "quiz_id": {
+    "$oid": "6823362b7151a37fcb4d4e59"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 3,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6823362b7151a37fcb4d4e5e"
+  },
+  "quiz_id": {
+    "$oid": "6823362b7151a37fcb4d4e59"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6823362b7151a37fcb4d4e5f"
+  },
+  "quiz_id": {
+    "$oid": "6823362b7151a37fcb4d4e59"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6823f72052b3864f81e75163"
+  },
+  "quiz_id": {
+    "$oid": "6823f72052b3864f81e75161"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6823f72052b3864f81e75164"
+  },
+  "quiz_id": {
+    "$oid": "6823f72052b3864f81e75161"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6823f72052b3864f81e75165"
+  },
+  "quiz_id": {
+    "$oid": "6823f72052b3864f81e75161"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 2,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6823f72052b3864f81e75166"
+  },
+  "quiz_id": {
+    "$oid": "6823f72052b3864f81e75161"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6823f72052b3864f81e75167"
+  },
+  "quiz_id": {
+    "$oid": "6823f72052b3864f81e75161"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683a8430ecf9973196a9fb28"
+  },
+  "quiz_id": {
+    "$oid": "683a8430ecf9973196a9fb22"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683a8430ecf9973196a9fb24"
+  },
+  "quiz_id": {
+    "$oid": "683a8430ecf9973196a9fb22"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683a8430ecf9973196a9fb26"
+  },
+  "quiz_id": {
+    "$oid": "683a8430ecf9973196a9fb22"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 3,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683a8430ecf9973196a9fb25"
+  },
+  "quiz_id": {
+    "$oid": "683a8430ecf9973196a9fb22"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 0,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683a8430ecf9973196a9fb27"
+  },
+  "quiz_id": {
+    "$oid": "683a8430ecf9973196a9fb22"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68442a538b8a361bdc4c57e4"
+  },
+  "quiz_id": {
+    "$oid": "68442a538b8a361bdc4c57df"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68442a538b8a361bdc4c57e1"
+  },
+  "quiz_id": {
+    "$oid": "68442a538b8a361bdc4c57df"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68442a538b8a361bdc4c57e2"
+  },
+  "quiz_id": {
+    "$oid": "68442a538b8a361bdc4c57df"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68442a538b8a361bdc4c57e3"
+  },
+  "quiz_id": {
+    "$oid": "68442a538b8a361bdc4c57df"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68442a538b8a361bdc4c57e5"
+  },
+  "quiz_id": {
+    "$oid": "68442a538b8a361bdc4c57df"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e17c618fad4d55edfd94"
+  },
+  "quiz_id": {
+    "$oid": "6848e17b618fad4d55edfd92"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e17c618fad4d55edfd95"
+  },
+  "quiz_id": {
+    "$oid": "6848e17b618fad4d55edfd92"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 0,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e17c618fad4d55edfd96"
+  },
+  "quiz_id": {
+    "$oid": "6848e17b618fad4d55edfd92"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 2,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e17c618fad4d55edfd97"
+  },
+  "quiz_id": {
+    "$oid": "6848e17b618fad4d55edfd92"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e17c618fad4d55edfd98"
+  },
+  "quiz_id": {
+    "$oid": "6848e17b618fad4d55edfd92"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e1a9be7bf18e9f3eee8c"
+  },
+  "quiz_id": {
+    "$oid": "6848e1a9be7bf18e9f3eee8a"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e1a9be7bf18e9f3eee8d"
+  },
+  "quiz_id": {
+    "$oid": "6848e1a9be7bf18e9f3eee8a"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e1a9be7bf18e9f3eee8e"
+  },
+  "quiz_id": {
+    "$oid": "6848e1a9be7bf18e9f3eee8a"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e1a9be7bf18e9f3eee8f"
+  },
+  "quiz_id": {
+    "$oid": "6848e1a9be7bf18e9f3eee8a"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "selected_answer": 0,
+  "is_correct": false,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e1a9be7bf18e9f3eee90"
+  },
+  "quiz_id": {
+    "$oid": "6848e1a9be7bf18e9f3eee8a"
+  },
+  "question_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e1a9be7bf18e9f3eee91"
+  },
+  "quiz_id": {
+    "$oid": "6848e1a9be7bf18e9f3eee8a"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e1a9be7bf18e9f3eee92"
+  },
+  "quiz_id": {
+    "$oid": "6848e1a9be7bf18e9f3eee8a"
+  },
+  "question_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e343716d4f59bcd4b1d2"
+  },
+  "quiz_id": {
+    "$oid": "6848e343716d4f59bcd4b1d0"
+  },
+  "question_id": {
+    "$oid": "67fe09f36445e7acf8c5c769"
+  },
+  "selected_answer": 2,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e343716d4f59bcd4b1d3"
+  },
+  "quiz_id": {
+    "$oid": "6848e343716d4f59bcd4b1d0"
+  },
+  "question_id": {
+    "$oid": "67fe09f36445e7acf8c5c765"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e343716d4f59bcd4b1d4"
+  },
+  "quiz_id": {
+    "$oid": "6848e343716d4f59bcd4b1d0"
+  },
+  "question_id": {
+    "$oid": "67fe09f36445e7acf8c5c768"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e343716d4f59bcd4b1d5"
+  },
+  "quiz_id": {
+    "$oid": "6848e343716d4f59bcd4b1d0"
+  },
+  "question_id": {
+    "$oid": "67fe09f36445e7acf8c5c764"
+  },
+  "selected_answer": 0,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e343716d4f59bcd4b1d6"
+  },
+  "quiz_id": {
+    "$oid": "6848e343716d4f59bcd4b1d0"
+  },
+  "question_id": {
+    "$oid": "68443417346f9b3778c42515"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e343716d4f59bcd4b1d7"
+  },
+  "quiz_id": {
+    "$oid": "6848e343716d4f59bcd4b1d0"
+  },
+  "question_id": {
+    "$oid": "67fe09f36445e7acf8c5c766"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e343716d4f59bcd4b1d8"
+  },
+  "quiz_id": {
+    "$oid": "6848e343716d4f59bcd4b1d0"
+  },
+  "question_id": {
+    "$oid": "67fe09f36445e7acf8c5c76a"
+  },
+  "selected_answer": 1,
+  "is_correct": true,
+  "__v": 0
+}]

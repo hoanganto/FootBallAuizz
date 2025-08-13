@@ -1,0 +1,130 @@
+[{
+  "_id": {
+    "$oid": "67f12d72e56a085569dc5b18"
+  },
+  "fullname": "Phạm Chí Hào",
+  "email": "phamchihao@quiz.com",
+  "password": "$2b$10$HIVXFfIBSEu4GDPIhJzw/.1vn5FywN3D.6oLMVdHQykDvbRlPaaoW",
+  "role": "admin",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67f51758f4174fa9f40bd4fc"
+  },
+  "fullname": "abc",
+  "email": "abc@quiz.com",
+  "password": "$2b$10$W7UGP/M5HjJ4P/FyA73aie0NgAF1Z1.GzROdrP2db/9SEsS2RHJuW",
+  "role": "user",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67f5184ef4174fa9f40bd501"
+  },
+  "fullname": "Kaka",
+  "email": "kaka@gmail.com",
+  "password": "$2b$10$4gRSsSgdhdtqcZ0iEKjgQuVh.lwI2NgbKweDXjgCj6xIyRGxbrNf6",
+  "role": "user",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "fullname": "Adc",
+  "email": "adc@gmail.com",
+  "password": "$2b$10$WWKTfZ81JHhczJx2sR1HU.CFiwHjjVFWESlEvr6xN.4lFJvAg9G/q",
+  "role": "user",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6819abe20ae140dd7790dd9d"
+  },
+  "fullname": "Phạm Chí Hào ",
+  "email": "pch@gmail.com",
+  "password": "$2b$10$O7Io2bkgXkx8IxwbssBZT.EmFavzg.3vGFWrlFCOBa8e.p.YgS0TG",
+  "role": "user",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681ab54ab1d35180ef67ae26"
+  },
+  "fullname": "D",
+  "email": "nd1410@gmail.com",
+  "password": "$2b$10$duZ0mNiu4uRszaS53hVyJekRgfgSSID9wTES9Kppi3r40mA7a2IoK",
+  "role": "user",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681c675e2735433ebc6908a3"
+  },
+  "fullname": "thanhbinh",
+  "email": "thanhbinh123@gmail.com",
+  "password": "$2b$10$GcPPmOnNCThn6gq4yjxsdOKT6ydbPU.1tCCBQFEJRK8W4es5y6vNi",
+  "role": "user",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68442a108b8a361bdc4c57d7"
+  },
+  "fullname": "L",
+  "email": "l@gmail.com",
+  "password": "$2b$10$r0Lf8diuOvW9sA751C404u2Cudh65LfZ1LDncKBvDw1827EXXoKlK",
+  "role": "user",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68442a358b8a361bdc4c57da"
+  },
+  "fullname": "M",
+  "email": "m@gmail.com",
+  "password": "$2b$10$MiOdAoWV0.eAx76iFbAKx.yOpFuAFdr.trS.DnpTpom83ZzpNipqu",
+  "role": "user",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68442a6a8b8a361bdc4c57eb"
+  },
+  "fullname": "O",
+  "email": "o@gmail.com",
+  "password": "$2b$10$elO.NQADnJ4lrqxkaB.Fa.I3wCb50t10gdgbULh4WNa.X.yeBnIIu",
+  "role": "user",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68442b448b8a361bdc4c57ee"
+  },
+  "fullname": "P",
+  "email": "p@gmail.com",
+  "password": "$2b$10$hWcRDkael9fqt/QIwa3R/.O8v6b/QRal/lUP/BWWM3b7DhySYYW3m",
+  "role": "user",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68442ca28b8a361bdc4c57f1"
+  },
+  "fullname": "A",
+  "email": "a@gmail.com",
+  "password": "$2b$10$r2c2BlYJ0tTH.P2I3d1QteUXIYbaiOZK9w.jsbT6ooMLDBXV7VbSa",
+  "role": "user",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e49550e76188ff4aa728"
+  },
+  "fullname": "V",
+  "email": "v@gmail.com",
+  "password": "$2b$10$.eq/ZQHaBaLZOpDz08O/wOI231J5na7iTmLXwgoHp/UisaZEgy/62",
+  "role": "user",
+  "__v": 0
+}]

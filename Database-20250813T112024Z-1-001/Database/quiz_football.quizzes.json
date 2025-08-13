@@ -1,0 +1,816 @@
+[{
+  "_id": {
+    "$oid": "67fe4affc45b234961925ba0"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-04-15T12:02:42.172Z"
+  },
+  "end_time": {
+    "$date": "2025-04-15T12:03:09.577Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff02a6a57e231945e82e04"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 40,
+  "start_time": {
+    "$date": "2025-04-16T01:06:27.641Z"
+  },
+  "end_time": {
+    "$date": "2025-04-16T01:06:44.202Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff03f6a57e231945e82e12"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 10,
+  "start_time": {
+    "$date": "2025-04-16T01:12:10.267Z"
+  },
+  "end_time": {
+    "$date": "2025-04-16T01:12:20.507Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff0e25109434d71852c121"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 0,
+  "start_time": {
+    "$date": "2025-04-16T01:55:22.506Z"
+  },
+  "end_time": {
+    "$date": "2025-04-16T01:55:47.475Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff0e99109434d71852c12b"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-04-16T01:57:30.228Z"
+  },
+  "end_time": {
+    "$date": "2025-04-16T01:57:42.979Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67ff0eea109434d71852c135"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "medium",
+  "score": 40,
+  "start_time": {
+    "$date": "2025-04-16T01:58:42.841Z"
+  },
+  "end_time": {
+    "$date": "2025-04-16T01:59:03.800Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680121dc37176c44a9f69d24"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-04-17T15:44:11.258Z"
+  },
+  "end_time": {
+    "$date": "2025-04-17T15:44:28.512Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68070827013b4953461a42ae"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-04-22T03:07:58.630Z"
+  },
+  "end_time": {
+    "$date": "2025-04-22T03:08:22.132Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680710abbc044de11023fe95"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "hard",
+  "score": 60,
+  "start_time": {
+    "$date": "2025-04-22T03:44:15.209Z"
+  },
+  "end_time": {
+    "$date": "2025-04-22T03:44:41.579Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680710debc044de11023fea5"
+  },
+  "user_id": {
+    "$oid": "67f5184ef4174fa9f40bd501"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-04-22T03:45:19.152Z"
+  },
+  "end_time": {
+    "$date": "2025-04-22T03:45:32.700Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6807690d01108ca0c00bbbd9"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-04-22T10:01:31.144Z"
+  },
+  "end_time": {
+    "$date": "2025-04-22T10:01:48.481Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "680845f9d81377fa8d0d3de8"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-04-23T01:44:11.832Z"
+  },
+  "end_time": {
+    "$date": "2025-04-23T01:44:23.796Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68084af833c0f91e306ec0ab"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 20,
+  "start_time": {
+    "$date": "2025-04-23T02:05:29.084Z"
+  },
+  "end_time": {
+    "$date": "2025-04-23T02:05:43.171Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185a45e28daee3ab813700"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-05-05T06:26:57.989Z"
+  },
+  "end_time": {
+    "$date": "2025-05-05T06:27:17.662Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185a9ee28daee3ab81370b"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-05-05T06:28:30.967Z"
+  },
+  "end_time": {
+    "$date": "2025-05-05T06:28:46.112Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185b59e28daee3ab813716"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-05-05T06:31:41.114Z"
+  },
+  "end_time": {
+    "$date": "2025-05-05T06:31:52.914Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185d29e28daee3ab81372d"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-05-05T06:39:26.917Z"
+  },
+  "end_time": {
+    "$date": "2025-05-05T06:39:36.825Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68185ff73f5d0138b945b0dc"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-05-05T06:51:20.014Z"
+  },
+  "end_time": {
+    "$date": "2025-05-05T06:51:34.985Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681860f18730a0001d074e6e"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-05-05T06:55:35.386Z"
+  },
+  "end_time": {
+    "$date": "2025-05-05T06:55:44.992Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681860ff8730a0001d074e78"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 10,
+  "start_time": {
+    "$date": "2025-05-05T06:55:52.085Z"
+  },
+  "end_time": {
+    "$date": "2025-05-05T06:55:59.711Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681861128730a0001d074e82"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 30,
+  "start_time": {
+    "$date": "2025-05-05T06:56:10.542Z"
+  },
+  "end_time": {
+    "$date": "2025-05-05T06:56:18.743Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681861f78730a0001d074e8c"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 20,
+  "start_time": {
+    "$date": "2025-05-05T07:00:00.166Z"
+  },
+  "end_time": {
+    "$date": "2025-05-05T07:00:07.173Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681863af0ee5b056560295a2"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 10,
+  "start_time": {
+    "$date": "2025-05-05T07:07:19.432Z"
+  },
+  "end_time": {
+    "$date": "2025-05-05T07:07:26.817Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6818649c0ee5b056560295b4"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 20,
+  "start_time": {
+    "$date": "2025-05-05T07:11:17.219Z"
+  },
+  "end_time": {
+    "$date": "2025-05-05T07:11:24.474Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681867540ee5b056560295c7"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 20,
+  "start_time": {
+    "$date": "2025-05-05T07:22:51.325Z"
+  },
+  "end_time": {
+    "$date": "2025-05-05T07:22:59.989Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6818686f0ee5b056560295d6"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 30,
+  "start_time": {
+    "$date": "2025-05-05T07:27:35.490Z"
+  },
+  "end_time": {
+    "$date": "2025-05-05T07:27:43.511Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68186b090ee5b056560295ee"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-05-05T07:38:39.259Z"
+  },
+  "end_time": {
+    "$date": "2025-05-05T07:38:49.674Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68186bb60ee5b056560295fc"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 30,
+  "start_time": {
+    "$date": "2025-05-05T07:41:35.193Z"
+  },
+  "end_time": {
+    "$date": "2025-05-05T07:41:42.225Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6819964d3b6fa61ee9366e5f"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-05-06T04:55:23.746Z"
+  },
+  "end_time": {
+    "$date": "2025-05-06T04:55:40.864Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681998ee3b6fa61ee9366e6e"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-05-06T05:06:30.810Z"
+  },
+  "end_time": {
+    "$date": "2025-05-06T05:06:53.907Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681999083b6fa61ee9366e7a"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-05-06T05:07:05.646Z"
+  },
+  "end_time": {
+    "$date": "2025-05-06T05:07:19.372Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68199a3e3b6fa61ee9366e89"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-05-06T05:12:12.458Z"
+  },
+  "end_time": {
+    "$date": "2025-05-06T05:12:29.884Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68199b2b3b6fa61ee9366ebc"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 40,
+  "start_time": {
+    "$date": "2025-05-06T05:16:09.822Z"
+  },
+  "end_time": {
+    "$date": "2025-05-06T05:16:26.908Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68199b913b6fa61ee9366ec8"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 20,
+  "start_time": {
+    "$date": "2025-05-06T05:17:55.948Z"
+  },
+  "end_time": {
+    "$date": "2025-05-06T05:18:08.971Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6819b5130ae140dd7790ddf0"
+  },
+  "user_id": {
+    "$oid": "6819abe20ae140dd7790dd9d"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-05-06T07:06:47.521Z"
+  },
+  "end_time": {
+    "$date": "2025-05-06T07:06:58.586Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681aafd39b99f228a9a2e776"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-05-07T00:56:39.374Z"
+  },
+  "end_time": {
+    "$date": "2025-05-07T00:56:51.017Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681ab5b9b1d35180ef67ae2e"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 30,
+  "start_time": {
+    "$date": "2025-05-07T01:21:45.497Z"
+  },
+  "end_time": {
+    "$date": "2025-05-07T01:22:01.596Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681ab5bfb1d35180ef67ae36"
+  },
+  "user_id": {
+    "$oid": "681ab54ab1d35180ef67ae26"
+  },
+  "level": "easy",
+  "score": 30,
+  "start_time": {
+    "$date": "2025-05-07T01:22:38.532Z"
+  },
+  "end_time": {
+    "$date": "2025-05-07T01:22:56.127Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681ab5d7b1d35180ef67ae42"
+  },
+  "user_id": {
+    "$oid": "681ab54ab1d35180ef67ae26"
+  },
+  "level": "medium",
+  "score": 40,
+  "start_time": {
+    "$date": "2025-05-07T01:23:00.272Z"
+  },
+  "end_time": {
+    "$date": "2025-05-07T01:23:19.606Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681c67962735433ebc6908a8"
+  },
+  "user_id": {
+    "$oid": "681c675e2735433ebc6908a3"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-05-08T08:12:38.344Z"
+  },
+  "end_time": {
+    "$date": "2025-05-08T08:13:10.928Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681c67cf2735433ebc6908b4"
+  },
+  "user_id": {
+    "$oid": "681c675e2735433ebc6908a3"
+  },
+  "level": "medium",
+  "score": 100,
+  "start_time": {
+    "$date": "2025-05-08T08:13:27.539Z"
+  },
+  "end_time": {
+    "$date": "2025-05-08T08:14:08.045Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6823362b7151a37fcb4d4e59"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 40,
+  "start_time": {
+    "$date": "2025-05-13T12:07:59.772Z"
+  },
+  "end_time": {
+    "$date": "2025-05-13T12:08:10.260Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6823f72052b3864f81e75161"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 40,
+  "start_time": {
+    "$date": "2025-05-14T01:51:17.647Z"
+  },
+  "end_time": {
+    "$date": "2025-05-14T01:51:28.268Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683a8430ecf9973196a9fb22"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 30,
+  "start_time": {
+    "$date": "2025-05-31T04:23:00.802Z"
+  },
+  "end_time": {
+    "$date": "2025-05-31T04:23:10.661Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68442a538b8a361bdc4c57df"
+  },
+  "user_id": {
+    "$oid": "68442a358b8a361bdc4c57da"
+  },
+  "level": "easy",
+  "score": 50,
+  "start_time": {
+    "$date": "2025-06-07T12:02:15.438Z"
+  },
+  "end_time": {
+    "$date": "2025-06-07T12:02:27.062Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e17b618fad4d55edfd92"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 30,
+  "start_time": {
+    "$date": "2025-06-11T01:52:49.313Z"
+  },
+  "end_time": {
+    "$date": "2025-06-11T01:52:58.879Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e1a9be7bf18e9f3eee8a"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "easy",
+  "score": 60,
+  "start_time": {
+    "$date": "2025-06-11T01:53:27.304Z"
+  },
+  "end_time": {
+    "$date": "2025-06-11T01:53:44.252Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6848e343716d4f59bcd4b1d0"
+  },
+  "user_id": {
+    "$oid": "67f5d53d9a537a82bf8c4330"
+  },
+  "level": "medium",
+  "score": 140,
+  "start_time": {
+    "$date": "2025-06-11T02:00:15.565Z"
+  },
+  "end_time": {
+    "$date": "2025-06-11T02:00:34.807Z"
+  },
+  "__v": 0
+}]

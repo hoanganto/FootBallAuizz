@@ -1,0 +1,336 @@
+[{
+  "_id": {
+    "$oid": "67fe09b26445e7acf8c5c75c"
+  },
+  "question_text": "Ngôi sao nào nổi tiếng với kiểu tóc Mohawk tại World Cup 2014?",
+  "image_url": "https://m.media-amazon.com/images/M/MV5BMTFjZDAyOTEtOGU1MS00ODVkLWJlZWYtNmRlMWQwODAyYmIzXkEyXkFqcGc%40._V1_.jpg",
+  "option": [
+    "Pogba",
+    "Balotelli",
+    "Neymar",
+    "Ramos"
+  ],
+  "level": "easy",
+  "correct_answer": 1,
+  "score": 10
+},
+{
+  "_id": {
+    "$oid": "67fe09b26445e7acf8c5c75b"
+  },
+  "question_text": "Sân vận động Old Trafford là sân nhà của CLB nào?",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Old_Trafford_inside_20060726_1.jpg",
+  "option": [
+    "Liverpool",
+    "Arsenal",
+    "Manchester United",
+    "Chelsea"
+  ],
+  "level": "easy",
+  "correct_answer": 2,
+  "score": 10
+},
+{
+  "_id": {
+    "$oid": "67fe09b26445e7acf8c5c75d"
+  },
+  "question_text": "Ai là đội trưởng của Argentina tại World Cup 2022?",
+  "image_url": "https://cdn.ithethao.vn/uploads/2024/06/13/messi-xac-nhan-giai-nghe-trong-mau-ao-inter-miami_218563.jpg",
+  "option": [
+    "Di María",
+    "Otamendi",
+    "Messi",
+    "Lautaro"
+  ],
+  "level": "easy",
+  "correct_answer": 2,
+  "score": 10
+},
+{
+  "_id": {
+    "$oid": "67fe09b26445e7acf8c5c75e"
+  },
+  "question_text": "CR7 là biệt danh của cầu thủ nào?",
+  "image_url": "https://hips.hearstapps.com/hmg-prod/images/cristiano-ronaldo-of-portugal-reacts-as-he-looks-on-during-news-photo-1725633476.jpg",
+  "option": [
+    "Cristiano Ronaldo",
+    "Ronaldinho",
+    "Ronaldo Nazário",
+    "Gareth Bale"
+  ],
+  "level": "easy",
+  "correct_answer": 0,
+  "score": 10
+},
+{
+  "_id": {
+    "$oid": "67fe09b26445e7acf8c5c760"
+  },
+  "question_text": "Đội bóng nào có biệt danh là 'The Blues'?",
+  "image_url": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cc/Chelsea_FC.svg/800px-Chelsea_FC.svg.png",
+  "option": [
+    "Chelsea",
+    "Man City",
+    "Leicester",
+    "Tottenham"
+  ],
+  "level": "easy",
+  "correct_answer": 0,
+  "score": 10
+},
+{
+  "_id": {
+    "$oid": "67fe09b26445e7acf8c5c75a"
+  },
+  "question_text": "Quốc gia nào vô địch World Cup 2018?",
+  "image_url": "https://uploads.nguoidothi.net.vn/content/f7cb70db-ec19-44c3-a4d0-5f107aa6657c.jpg",
+  "option": [
+    "Đức",
+    "Brazil",
+    "Pháp",
+    "Croatia"
+  ],
+  "level": "easy",
+  "correct_answer": 2,
+  "score": 10
+},
+{
+  "_id": {
+    "$oid": "67fe09f36445e7acf8c5c769"
+  },
+  "question_text": "Cầu thủ người Ai Cập nào nổi tiếng tại Liverpool?",
+  "image_url": "https://tse3.mm.bing.net/th?id=OIP.E74YhuRR0JpAIg6RNRCWRQHaHa&w=200&h=200&c=7",
+  "option": [
+    "Elneny",
+    "Mahrez",
+    "Salah",
+    "Trezeguet"
+  ],
+  "level": "medium",
+  "correct_answer": 2,
+  "score": 20
+},
+{
+  "_id": {
+    "$oid": "67fe09f36445e7acf8c5c76a"
+  },
+  "question_text": "Pele giành bao nhiêu cúp World Cup trong sự nghiệp?",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Pele_con_brasil_%28cropped%29.jpg",
+  "option": [
+    "2",
+    "3",
+    "4",
+    "1"
+  ],
+  "level": "medium",
+  "correct_answer": 1,
+  "score": 20
+},
+{
+  "_id": {
+    "$oid": "67fe09f36445e7acf8c5c764"
+  },
+  "question_text": "Cầu thủ nào ghi cú hat-trick nhanh nhất trong lịch sử Premier League?",
+  "image_url": "https://e0.365dm.com/22/06/1600x900/skysports-sadio-mane-liverpool_5807316.jpg?20220617100939=",
+  "option": [
+    "Sadio Mané",
+    "Aguero",
+    "Salah",
+    "Rooney"
+  ],
+  "level": "medium",
+  "correct_answer": 0,
+  "score": 20
+},
+{
+  "_id": {
+    "$oid": "67fe09f36445e7acf8c5c765"
+  },
+  "question_text": "Đội nào từng vô địch Champions League 3 năm liên tiếp?",
+  "image_url": "https://upload.wikimedia.org/wikipedia/en/thumb/5/56/Real_Madrid_CF.svg/1200px-Real_Madrid_CF.svg.png",
+  "option": [
+    "Barcelona",
+    "Real Madrid",
+    "Bayern Munich",
+    "Juventus"
+  ],
+  "level": "medium",
+  "correct_answer": 1,
+  "score": 20
+},
+{
+  "_id": {
+    "$oid": "67fe09f36445e7acf8c5c766"
+  },
+  "question_text": "Cầu thủ nào có biệt danh là 'Người không phổi'?",
+  "image_url": "https://b.fssta.com/uploads/application/soccer/headshots/24167.png",
+  "option": [
+    "Pogba",
+    "Kanté",
+    "Casemiro",
+    "Modric"
+  ],
+  "level": "medium",
+  "correct_answer": 1,
+  "score": 20
+},
+{
+  "_id": {
+    "$oid": "67fe09f36445e7acf8c5c768"
+  },
+  "question_text": "Đội bóng nào giành cú ăn ba mùa 1998–1999?",
+  "image_url": "https://upload.wikimedia.org/wikipedia/en/thumb/7/7a/Manchester_United_FC_crest.svg/1200px-Manchester_United_FC_crest.svg.png",
+  "option": [
+    "Arsenal",
+    "Manchester United",
+    "Barcelona",
+    "Bayern Munich"
+  ],
+  "level": "medium",
+  "correct_answer": 1,
+  "score": 20
+},
+{
+  "_id": {
+    "$oid": "67fe0a036445e7acf8c5c76b"
+  },
+  "question_text": "Ai là người đầu tiên giành Quả bóng vàng ba lần liên tiếp?",
+  "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRfyrvRr6UpzR3fl6yG4nUVSXfg0-BlhdU1jUISDJuH17XhCIpQgoHT1VXb8ReRLxm-b7PrYnkSG56v4wzq5JmgdFui26jJF_0VUPKDUhH",
+  "option": [
+    "Cristiano Ronaldo",
+    "Johan Cruyff",
+    "Messi",
+    "Michel Platini"
+  ],
+  "level": "hard",
+  "correct_answer": 3,
+  "score": 30
+},
+{
+  "_id": {
+    "$oid": "67fe0a036445e7acf8c5c76e"
+  },
+  "question_text": "Cầu thủ nào từng chơi cho cả Real Madrid, Barcelona, và Inter Milan?",
+  "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSISj9AJ1I901Y_ugFBE98W7cI19oaztWxQGA&s",
+  "option": [
+    "Luis Figo",
+    "Ronaldo Nazário",
+    "Samuel Eto'o",
+    "Roberto Carlos"
+  ],
+  "level": "hard",
+  "correct_answer": 1,
+  "score": 30
+},
+{
+  "_id": {
+    "$oid": "67fe0a036445e7acf8c5c771"
+  },
+  "question_text": "CLB nào chưa từng vô địch Ngoại Hạng Anh nhưng từng giành FA Cup?",
+  "image_url": "https://upload.wikimedia.org/wikipedia/en/thumb/4/43/Wigan_Athletic.svg/1200px-Wigan_Athletic.svg.png",
+  "option": [
+    "Leicester",
+    "Wigan Athletic",
+    "Fulham",
+    "West Ham"
+  ],
+  "level": "hard",
+  "correct_answer": 1,
+  "score": 30
+},
+{
+  "_id": {
+    "$oid": "67fe0a036445e7acf8c5c770"
+  },
+  "question_text": "Cầu thủ nào bị treo giò vì cắn người trong World Cup 2014?",
+  "image_url": "https://tse4.mm.bing.net/th?id=OIP.98hsZEkCQtJWXGwyCqkz7gHaGp&r=0&w=200&h=179&c=7",
+  "option": [
+    "Diego Costa",
+    "Luis Suárez",
+    "Chiellini",
+    "Balotelli"
+  ],
+  "level": "hard",
+  "correct_answer": 1,
+  "score": 30
+},
+{
+  "_id": {
+    "$oid": "67fe0a036445e7acf8c5c76c"
+  },
+  "question_text": "Đội tuyển nào đã thua trong trận chung kết World Cup nhiều lần nhất?",
+  "image_url": "https://i.pinimg.com/736x/7e/23/80/7e238089a2201e9c336d698b96425f53.jpg",
+  "option": [
+    "Argentina",
+    "Pháp",
+    "Đức",
+    "Hà Lan"
+  ],
+  "level": "hard",
+  "correct_answer": 2,
+  "score": 30
+},
+{
+  "_id": {
+    "$oid": "67fe0a036445e7acf8c5c76d"
+  },
+  "question_text": "Ai là cầu thủ ghi nhiều bàn nhất trong lịch sử Champions League (tính đến 2024)?",
+  "image_url": "https://tse4.mm.bing.net/th?id=OIP.dL4GTuT16FdPgZpQ91_xdgHaJ3&w=200&h=266&c=7",
+  "option": [
+    "Messi",
+    "Cristiano Ronaldo",
+    "Lewandowski",
+    "Benzema"
+  ],
+  "level": "hard",
+  "correct_answer": 1,
+  "score": 30
+},
+{
+  "_id": {
+    "$oid": "67fe0a036445e7acf8c5c76f"
+  },
+  "question_text": "Ai là huấn luyện viên vô địch Champions League với hai đội khác nhau gần nhất?",
+  "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS47yqGGv8R4OJgfZ92zlwtZSvoD_O-X0CsxfBCCeQ9_QS6T4Ls51wHUAYW80r0CMJcL5M-QLNlPyauV0PF6wU06Ckn52rgOp8sr8YhIoiPXg",
+  "option": [
+    "Mourinho",
+    "Zidane",
+    "Ancelotti",
+    "Pep Guardiola"
+  ],
+  "level": "hard",
+  "correct_answer": 2,
+  "score": 30
+},
+{
+  "_id": {
+    "$oid": "67fe46ff6445e7acf8c5cc4c"
+  },
+  "question_text": "Cầu thủ nào được mệnh danh là 'El Pulga'?",
+  "image_url": "https://nld.mediacdn.vn/2019/12/3/qbv-1575330525379894955928.jpg",
+  "option": [
+    "Lionel Messi",
+    "Cristiano Ronaldo",
+    "Neymar Jr",
+    "Luis Suárez"
+  ],
+  "level": "easy",
+  "correct_answer": 0,
+  "score": 10
+},
+{
+  "_id": {
+    "$oid": "68443417346f9b3778c42515"
+  },
+  "question_text": "Ai là cầu thủ ghi nhiều bàn thắng nhất tại World Cup 2018?",
+  "image_url": "https://baodongnai.com.vn/file/e7837c02876411cd0187645a2551379f/dataimages/202307/original/images2533882_harry_kane_anh_598.jpg",
+  "option": [
+    "Luka Modrić",
+    "Harry Kane",
+    "Antoine Griezmann",
+    "Kylian Mbappé"
+  ],
+  "level": "medium",
+  "correct_answer": 1,
+  "score": 20
+}]
